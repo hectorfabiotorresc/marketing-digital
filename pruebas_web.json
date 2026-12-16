@@ -977,11 +977,11 @@
   },
   {
    "archivo": "pruebas/web.test.ts",
-   "titulo_es": "inicio común TSPM › el encabezado enlaza a la página de inicio común de los 12 cursos, en la misma pestaña",
+   "titulo_es": "inicio común MPSD › el encabezado enlaza a la página de inicio común de los 12 cursos, en la misma pestaña",
    "titulo_en": "The header links to the shared home page of the 12 courses, in the same tab",
    "referencia": "Pedido del profesor (dic. 2026): «Todos los 12 cursos deben iniciar en el mismo home page»; página en https://hectorfabiotorresc.github.io/ || Teacher's request: all 12 courses start at the same home page",
-   "es": "La constante INICIO_TSPM es exactamente https://hectorfabiotorresc.github.io/ y el encabezado de App.tsx tiene el enlace «← Inicio TSPM / ← TSPM home» hacia ella sin target (se abre en la misma pestaña). Si la dirección cambia o el enlace desaparece, el estudiante pierde el camino de vuelta a los demás cursos.",
-   "en": "The INICIO_TSPM constant is exactly https://hectorfabiotorresc.github.io/ and App.tsx's header holds the «← Inicio TSPM / ← TSPM home» link to it with no target (opens in the same tab). If the address changes or the link disappears, students lose their way back to the other courses.",
+   "es": "La constante INICIO_TSPM es exactamente https://hectorfabiotorresc.github.io/ y el encabezado de App.tsx tiene el enlace «← Inicio MPSD / ← MPSD home» hacia ella sin target (se abre en la misma pestaña). Si la dirección cambia o el enlace desaparece, el estudiante pierde el camino de vuelta a los demás cursos.",
+   "en": "The INICIO_TSPM constant is exactly https://hectorfabiotorresc.github.io/ and App.tsx's header holds the «← Inicio MPSD / ← MPSD home» link to it with no target (opens in the same tab). If the address changes or the link disappears, students lose their way back to the other courses.",
    "ok": true
   },
   {
