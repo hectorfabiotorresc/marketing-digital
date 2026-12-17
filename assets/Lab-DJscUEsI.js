@@ -1,4 +1,4 @@
-import{u as S,r as g,o as N,j as a,S as D}from"./index-DizcR_cP.js";import{L as F,P as b,g as x,I as E,b as d,j as I,B as L,R as O,l as P}from"./index-Dk8kGD0J.js";function k(s,i,e){const r=n=>n||"________";return e==="es"?`ACUERDO SIMPLE DE COLABORACIÓN
+import{u as S,r as g,o as N,j as a,S as D}from"./index-Dzbg1idf.js";import{L as F,P as b,g as x,I as E,b as d,j as I,B as L,R as O,l as P}from"./index--59iwiBd.js";function k(s,i,e){const r=n=>n||"________";return e==="es"?`ACUERDO SIMPLE DE COLABORACIÓN
 
 Partes: ${r(i)} y ${r(s.con)}.
 Tipo de colaboración: ${r(s.tipo)}.
